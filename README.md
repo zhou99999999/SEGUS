@@ -33,19 +33,19 @@
 
 ---
 
-## 快速下载与安装（v1.30.0）
+## 快速下载与安装（v1.30.1）
 
 推荐优先使用官网国内高速直链（支持断点续传），亦可从 GitHub Releases 归档下载：
 
 | 安装包 / 文档 | 说明 | 体积 | 高速下载 |
 |---|---|---|---|
-| `SEGUS-Desktop-Setup-1.30.0-Lite.exe` | Windows 10/11 64 位单文件安装包（双击即装） | 1.73 GB | [国内高速直链](https://segusai.com/download/desktop) · [GitHub 镜像](https://github.com/zhou99999999/SEGUS/releases/latest) |
+| `SEGUS-Desktop-Setup-1.30.1-Lite.exe` | Windows 10/11 64 位单文件安装包（双击即装） | 1.57 GB | [国内高速直链](https://segusai.com/download/desktop) · [GitHub 镜像](https://github.com/zhou99999999/SEGUS/releases/latest) |
 | `SEGUS-用户安装与使用手册-v1.29.0.pdf` | 8 页实机截图安装、配 Key 与 10 句开箱口令指南 | 1.72 MB | [在线查看 / 下载 PDF](https://segusai.com/download/manual) |
 | `SEGUS-Mobile-0.2.7-universal-release.apk` | Android 10+ 独立手机端与桌手互通拍档 | 149.7 MB | [国内高速直链](https://segusai.com/download/mobile) · [手机端仓库](https://github.com/zhou99999999/SEGUS-Mobile) |
 
 ### 系统要求与安装说明
 - **操作系统**：Windows 10（1809 及以上）或 Windows 11，64 位；无需自行安装 Python 或 Node 运行环境。
-- **磁盘空间**：安装包 1.73 GB，安装后占用约 4.2 GB（含本地离线语音识别、合成与向量检索模型），建议预留 8 GB 以上空间。
+- **磁盘空间**：安装包 1.57 GB，安装后占用约 4.2 GB（含本地离线语音识别、合成与向量检索模型），建议预留 8 GB 以上空间。
 - **数据保留**：覆盖安装新版完整保留既有对话、记忆、知识库与加密配置；卸载不会自动删除 `%APPDATA%\SegusData`。
 
 ---
