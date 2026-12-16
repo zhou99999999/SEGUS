@@ -33,13 +33,13 @@
 
 ---
 
-## 快速下载与安装（v1.30.2）
+## 快速下载与安装（v1.30.3）
 
 推荐优先使用官网国内高速直链（支持断点续传），亦可从 GitHub Releases 归档下载：
 
 | 安装包 / 文档 | 说明 | 体积 | 高速下载 |
 |---|---|---|---|
-| `SEGUS-Desktop-Setup-1.30.2-Lite.exe` | Windows 10/11 64 位单文件安装包（双击即装） | 1.57 GB | [国内高速直链](https://segusai.com/download/desktop) · [GitHub 镜像](https://github.com/zhou99999999/SEGUS/releases/latest) |
+| `SEGUS-Desktop-Setup-1.30.3-Lite.exe` | Windows 10/11 64 位单文件安装包（双击即装） | 1.57 GB | [国内高速直链](https://segusai.com/download/desktop) · [GitHub 镜像](https://github.com/zhou99999999/SEGUS/releases/latest) |
 | `SEGUS-用户安装与使用手册-v1.29.0.pdf` | 8 页实机截图安装、配 Key 与 10 句开箱口令指南 | 1.72 MB | [在线查看 / 下载 PDF](https://segusai.com/download/manual) |
 | `SEGUS-Mobile-0.2.7-universal-release.apk` | Android 10+ 独立手机端与桌手互通拍档 | 149.7 MB | [国内高速直链](https://segusai.com/download/mobile) · [手机端仓库](https://github.com/zhou99999999/SEGUS-Mobile) |
 
