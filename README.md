@@ -28,18 +28,18 @@
 
 ### 4. 持续成长的数字生命体架构与本机隐私安全
 - **Plan AGI-Mind 5.0 超级理解力与白箱意识**：升级语用深层意图推断、双工语音声学情绪理解与屏幕/桌面上下文融合，并内置 28 模块认知与情绪架构（全局工作空间反反刍、语义共情评估、有界声学韵律桥接、每日自传体日记、五维关系信任曲线与数据驱动活体节律），搭配本机离线 `bge-m3` 语义检索与遗忘曲线长期记忆。
-- **本机优先与四级安全红线**：全部对话、记忆、知识库与自传日记均保存在本机 `%APPDATA%\SegusData`；API Key 与本地凭据保险箱（Vault）经 Windows DPAPI 硬件级加密存储；全部操作按 L0 只读 / L1 可撤销写 / L2 外发 / L3 高危四级分级，删文件、发消息、付款与修改系统必经你确认或本地安全密码二次核验。
+- **本机优先与四级安全红线**：全部对话、记忆、知识库与自传日记均保存在本机 `%APPDATA%\SegusData`；API Key 与本地凭据保险箱（Vault）经 Windows 本机账户保护 硬件级加密存储；全部操作按 L0 只读 / L1 可撤销写 / L2 外发 / L3 高危四级分级，删文件、发消息、付款与修改系统必经你确认或本地安全密码二次核验。
 - **18 家国内外大模型统一同步**：首次启动两步向导即可直达官网申请 Key，配置一次自动同步至对话、实时、推理、复核与本地 Ollama 离线角色，支持跨厂商质量复核。
 
 ---
 
-## 快速下载与安装（v1.30.4）
+## 快速下载与安装（v1.30.5）
 
 推荐优先使用官网国内高速直链（支持断点续传），亦可从 GitHub Releases 归档下载：
 
 | 安装包 / 文档 | 说明 | 体积 | 高速下载 |
 |---|---|---|---|
-| `SEGUS-Desktop-Setup-1.30.4-Lite.exe` | Windows 10/11 64 位单文件安装包（双击即装） | 1.57 GB | [国内高速直链](https://segusai.com/download/desktop) · [GitHub 镜像](https://github.com/zhou99999999/SEGUS/releases/latest) |
+| `SEGUS-Desktop-Setup-1.30.5-Lite.exe` | Windows 10/11 64 位单文件安装包（双击即装） | 1.57 GB | [国内高速直链](https://segusai.com/download/desktop) · [GitHub 镜像](https://github.com/zhou99999999/SEGUS/releases/latest) |
 | `SEGUS-用户安装与使用手册-v1.29.0.pdf` | 8 页实机截图安装、配 Key 与 10 句开箱口令指南 | 1.72 MB | [在线查看 / 下载 PDF](https://segusai.com/download/manual) |
 | `SEGUS-Mobile-0.2.7-universal-release.apk` | Android 10+ 独立手机端与桌手互通拍档 | 149.7 MB | [国内高速直链](https://segusai.com/download/mobile) · [手机端仓库](https://github.com/zhou99999999/SEGUS-Mobile) |
 
