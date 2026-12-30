@@ -21,9 +21,9 @@
 - **深空暗色 / 冰川浅色双主题与 5 壳层窗口全同步**：在沉浸菜单「舰桥设置 → 外观与主题」支持暗色、冰川浅色与跟随系统一键切换，同步驱动启动画面、悬浮球、副驾窗、错误页与接管提示边框，并支持减少动效与完整键盘无障碍。
 - **双模态无缝切换**：经典文字工作台与 3D 粒子光球沉浸语音台一键切换；全模态输入框支持拖入或粘贴图片、PDF、Word、Excel、音频、视频、文件夹，并支持 `@` 提及技能/员工/知识库与 `/` 快捷指令。
 
-### 3. 多模态视频学习、210 项随包技能与 11 席数字员工团队
+### 3. 多模态视频学习、212 项随包技能与 11 席数字员工团队
 - **自主看视频与听口播学习（`video.learn`）**：支持 YouTube、B 站、抖音公开内容及本地/企业微信视频的字幕抽取、音频流下载转写与关键帧视觉理解，自动沉淀进本地视频检索库与长期 Wiki 知识库。
-- **210 项随包技能 + 86 项 MCP 服务目录**：覆盖办公文档、数据表格、3D 图解、路线规划、媒体剪辑、代码工程与抖音双轨生态；自然语言提出需求即可自动检索并匹配技能。
+- **212 项随包技能 + 86 项 MCP 服务目录**：覆盖办公文档、数据表格、3D 图解、路线规划、媒体剪辑、代码工程与抖音双轨生态；自然语言提出需求即可自动检索并匹配技能。
 - **Bot Team 2.0 多智能体协同**：内置 11 席全能 OS 编队与增长旗舰编队，支持真 DAG 并行执行、任务看板、工作树隔离并发编程与时光机回溯/分叉。
 
 ### 4. 持续成长的数字生命体架构与本机隐私安全
@@ -33,19 +33,19 @@
 
 ---
 
-## 快速下载与安装（v1.30.6）
+## 快速下载与安装（v1.30.7）
 
 推荐优先使用官网国内高速直链（支持断点续传），亦可从 GitHub Releases 归档下载：
 
 | 安装包 / 文档 | 说明 | 体积 | 高速下载 |
 |---|---|---|---|
-| `SEGUS-Desktop-Setup-1.30.6-Lite.exe` | Windows 10/11 64 位单文件安装包（双击即装） | 1.57 GB | [国内高速直链](https://segusai.com/download/desktop) · [GitHub 镜像](https://github.com/zhou99999999/SEGUS/releases/latest) |
-| `SEGUS-用户安装与使用手册-v1.29.0.pdf` | 8 页实机截图安装、配 Key 与 10 句开箱口令指南 | 1.72 MB | [在线查看 / 下载 PDF](https://segusai.com/download/manual) |
-| `SEGUS-Mobile-0.2.7-universal-release.apk` | Android 10+ 独立手机端与桌手互通拍档 | 149.7 MB | [国内高速直链](https://segusai.com/download/mobile) · [手机端仓库](https://github.com/zhou99999999/SEGUS-Mobile) |
+| `SEGUS-Desktop-Setup-1.30.7-Lite.exe` | Windows 10/11 64 位单文件安装包（双击即装） | 1.58 GB | [国内高速直链](https://segusai.com/download/desktop) · [GitHub 镜像](https://github.com/zhou99999999/SEGUS/releases/latest) |
+| `SEGUS-用户安装与使用手册-v1.30.7.pdf` | 8 页实机截图安装、配 Key 与 10 句开箱口令指南 | 1.72 MB | [在线查看 / 下载 PDF](https://segusai.com/download/manual) |
+| `SEGUS-Mobile-0.2.11-universal-release.apk` | Android 10+ 独立手机端与桌手互通拍档 | 171.5 MB | [国内高速直链](https://segusai.com/download/mobile) · [手机端仓库](https://github.com/zhou99999999/SEGUS-Mobile) |
 
 ### 系统要求与安装说明
 - **操作系统**：Windows 10（1809 及以上）或 Windows 11，64 位；无需自行安装 Python 或 Node 运行环境。
-- **磁盘空间**：安装包 1.57 GB，安装后占用约 4.2 GB（含本地离线语音识别、合成与向量检索模型），建议预留 8 GB 以上空间。
+- **磁盘空间**：安装包 1.58 GB，安装后占用约 4.2 GB（含本地离线语音识别、合成与向量检索模型），建议预留 8 GB 以上空间。
 - **数据保留**：覆盖安装新版完整保留既有对话、记忆、知识库与加密配置；卸载不会自动删除 `%APPDATA%\SegusData`。
 
 ---
